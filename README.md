@@ -1,0 +1,1 @@
+- senga 3 ta pochta yubordim bularni ichida mayiz bor
